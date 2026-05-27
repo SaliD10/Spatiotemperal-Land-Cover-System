@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Spatiotemporal Land Classification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- NAVBAR AND HERO -->
+<div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">LAND CLASSIFICATION</h2>
+            </div>
+
+           <div class="nav-right">
+                <ul>
+                    <li><a href="#">LOGIN</a></li>
+                    <li><a href="#">UPLOAD IMAGE</a></li>
+                    <li><a href="#">VIEW RESULTS</a></li>
+                    <li><a href="#">ABOUT SYSTEM</a></li>
+                </ul>
+            </div>
+
+            <div class="search">
+                <input class="srch" type="search" placeholder="Type to search">
+                <button class="btn">Search</button>
+            </div>
+        </div>
+
+        <!-- HERO SECTION -->
+        <div class="hero">
+            <span class="badge">Landsat 8 OLI</span>
+            <h1>Spatiotemporal Land Cover<br>Classification System</h1>
+            <p>Monitor deforestation, track land use changes, and generate accurate LULC maps
+               using satellite imagery and Decision Tree classifiers.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">Get Started</button>
+                <button class="btn-outline">Learn More</button>
+            </div>
+        </div>
+
+        <!-- STATS STRIP -->
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-num">30m</div>
+                <div class="stat-label">Image Resolution</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">Landsat 8</div>
+                <div class="stat-label">Satellite Source</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">LULC</div>
+                <div class="stat-label">Classification Type</div>
+            </div>
+        </div>
+     </div>
+    </div>
+
+    <!-- FEATURES SECTION -->
+    <div class="features">
+        <h2>What the System Does</h2>
+        <p class="features-sub">From raw satellite data to actionable land cover insights</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon" style="background:#fff8e1;">🛰️</div>
+                <h3>Satellite Image Upload</h3>
+                <p>Import raw Landsat 8 OLI imagery directly into the system for processing and analysis.</p>
+                <span class="tag" style="background:#fff8e1; color:#f9a825;">Data Input</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#e8f5e9;">⚙️</div>
+                <h3>Automated Preprocessing</h3>
+                <p>Atmospheric correction, noise reduction, and normalization applied automatically before classification.</p>
+                <span class="tag" style="background:#e8f5e9; color:#2e7d32;">Processing</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#e3f2fd;">🌿</div>
+                <h3>Land Cover Classification</h3>
+                <p>Decision Tree and Maximum Likelihood classifiers categorize terrain into land use types accurately.</p>
+                <span class="tag" style="background:#e3f2fd; color:#1565c0;">Classification</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#fce4ec;">📅</div>
+                <h3>Temporal Change Detection</h3>
+                <p>Compare land classifications across multiple time periods to detect and measure deforestation rates.</p>
+                <span class="tag" style="background:#fce4ec; color:#c62828;">Change Detection</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#ede7f6;">🗺️</div>
+                <h3>GIS Map Visualization</h3>
+                <p>Interactive thematic maps with layer controls to explore and interpret classification results spatially.</p>
+                <span class="tag" style="background:#ede7f6; color:#4527a0;">Visualization</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#e0f2f1;">📊</div>
+                <h3>Accuracy & Reports</h3>
+                <p>Confusion matrix, Kappa coefficient, and statistical summaries exported as downloadable reports.</p>
+                <span class="tag" style="background:#e0f2f1; color:#00695c;">Reporting</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- LOGIN SECTION -->
+    <div class="login-page" id="login">
+        <div class="login-wrap">
+
+            <!-- LEFT INFO PANEL -->
+            <div class="login-left">
+                <span class="login-badge">More Info</span>
+                <h2>Spatiotemporal Land Classification System</h2>
+                <p>Sign in to access satellite imagery processing, land cover classification,
+                   and change detection tools.</p>
+                <ul class="feature-list">
+                    <li><span class="dot"></span>Upload & process Landsat 8 imagery</li>
+                    <li><span class="dot"></span>Run Decision Tree classification</li>
+                    <li><span class="dot"></span>View temporal change detection maps</li>
+                    <li><span class="dot"></span>Export reports & accuracy metrics</li>
+                </ul>
+            </div>
+
+            <!-- RIGHT FORM PANEL -->
+            <div class="login-right">
+                <h3>Welcome</h3>
+                <p class="login-sub">Sign in to your account to continue</p>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password">
+                </div>
+
+                <div class="form-group">
+                    <label>Login As</label>
+                    <select class="role-select">
+                        <option value="">Select your role</option>
+                        <option value="researcher">Researcher / Analyst</option>
+                        <option value="admin">System Administrator</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label class="remember">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#" class="forgot">Forgot password?</a>
+                </div>
+
+                <button class="login-btn">Sign In</button>
+
+                <div class="divider">or</div>
+
+                <div class="register-link">
+                    Don't have an account? <a href="#">Register here</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+ <!-- UPLOAD SECTION -->
+<div class="upload-page" id="upload">
+    <h2>Upload Satellite Imagery</h2>
+    <p class="sub">Import raw Landsat 8 OLI imagery for preprocessing and land cover classification</p>
+
+    <div class="upload-wrap">
+
+        <!-- DRAG & DROP BOX -->
+        <div class="upload-box" onclick="document.getElementById('fileInput').click()">
+            <div class="upload-icon">🛰️</div>
+            <h3>Drag & Drop your image here</h3>
+            <p>Upload raw Landsat 8 OLI satellite imagery.<br>Supported formats shown below.</p>
+            <div class="formats">
+                <span class="fmt-tag">.TIF</span>
+                <span class="fmt-tag">.TIFF</span>
+                <span class="fmt-tag">.IMG</span>
+                <span class="fmt-tag">.HDF</span>
+                <span class="fmt-tag">.PNG</span>
+            </div>
+            <button class="browse-btn">Browse Files</button>
+            <input type="file" id="fileInput" accept=".tif,.tiff,.img,.hdf,.png">
+            <div class="progress-wrap" id="progressWrap" style="display:none; margin-top:16px;">
+                <div class="progress-label">
+                    <span id="fileName">filename.tif</span>
+                    <span id="pct">0%</span>
+                </div>
+                <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            </div>
+        </div>
+   </div>
+
+<!--IMAGE DETAILS FORM-->
+<div class="details-box">
+    <h3>Image Details</h3>
+
+     <div class="form-group">
+                <label>Satellite Source</label>
+                <select>
+                    <!--Landsat as default-->
+                    <option>Landsat 8 OLI</option>
+                    <option>Landsat 7 ETM+</option>
+                    <option>Sentinel-2</option>
+                </select>
+            </div>
+      
+     <div class="form-group">
+                <label>Acquisition Date</label>
+                <input type="date">
+            </div>
+
+     <div class="form-group">
+                <label>Study Area / Region</label>
+                <input type="text" placeholder="e.g. Kitwe, Zambia">
+            </div>
+
+      <div class="form-group">
+                <label>Classification Type</label>
+                <select>
+                    <option>Land Use Land Cover (LULC)</option>
+                    <option>Vegetation Index</option>
+                    <option>Change Detection</option>
+                </select>
+            </div>
+
+     <div class="submit-row">
+                <button class="submit-btn" onclick="simulateUpload()">Upload & Process</button>
+                <button class="clear-btn">Clear</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- WORKFLOW STEPS -->
+    <div class="steps">
+        <h3>What happens after uploading Image?</h3>
+        <div class="step-list">
+            <div class="step"><div class="step-num">1</div><p>Upload<br>Image</p></div>
+            <div class="step"><div class="step-num">2</div><p>Auto<br>Preprocess</p></div>
+            <div class="step"><div class="step-num">3</div><p>Run<br>Classification</p></div>
+            <div class="step"><div class="step-num">4</div><p>Store in<br>Firebase</p></div>
+            <div class="step"><div class="step-num">5</div><p>View<br>Results</p></div>
+        </div>
+      </div>
+    </div>                 
+</div>
+</body>
+</html>
+
+
