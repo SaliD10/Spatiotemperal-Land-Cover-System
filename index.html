@@ -255,7 +255,151 @@
             <div class="step"><div class="step-num">5</div><p>View<br>Results</p></div>
         </div>
       </div>
-    </div>                 
+    </div>  
+    
+<!--VIEW RESULTS SECTION-->
+<div class="results-page" id="results">
+    <h2>View Results</h2>
+    <p class="sub">Visulaized land cover maps, accuracy metrics, and temporal change detection outputs</p>
+
+    <!--TIME FILTER-->
+    <div class="time-filter">
+        <button class="time-btn active">All Periods</button>
+        <button class="time-btn ">2015</button>
+        <button class="time-btn ">2018</button>
+        <button class="time-btn ">2021</button>
+        <button class="time-btn ">2024</button>
+    </div>
+
+    <!--SUMMARY STATS-->
+    <div class="result-stats">
+        <div class="stat-card">
+        <div class="s-icon">🗺️</div>
+         <div class="s-num">4</div>
+         <div class="s-label">LULC Maps Generated</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-card">
+        <div class="s-icon">🗺️</div>
+        <div class="s-num">-18.4%</div>
+        <div class="s-label">Forest Cover Change</div>
+      
+    <div class="stat-card">
+            <div class="s-icon">📊</div>
+            <div class="s-num">87.3%</div>
+            <div class="s-label">Classification Accuracy</div>
+        </div>
+    
+    <div class="stat-card">
+            <div class="s-icon">📅</div>
+            <div class="s-num">9 yrs</div>
+            <div class="s-label">Time Period Covered</div>
+        </div>
+    </div>
+
+    <!-- MAIN RESULTS GRID -->
+    <div class="results-grid">
+
+    <!-- MAP -->
+    <div class="map-box">
+            <div class="map-header">
+                <h3>LULC Map — Kitwe, Zambia</h3>
+                <div class="map-controls">
+                    <button class="map-btn active">LULC</button>
+                    <button class="map-btn">Change</button>
+                    <button class="map-btn">Vegetation</button>
+                </div>
+            </div>
+
+            <div class="map-area">
+                <div class="map-placeholder">
+                    <div style="font-size:48px;">🗺️</div>
+                    <p>GIS Map renders here<br>via Firebase + Python API</p>
+                </div>
+            </div>
+
+            <div class="legend">
+                <h4>Land Cover Legend</h4>
+                <div class="legend-items">
+                    <div class="legend-item"><div class="legend-dot" style="background:#2e7d32;"></div>Dense Forest</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#81c784;"></div>Sparse Vegetation</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#ff8f00;"></div>Built-up Area</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#90a4ae;"></div>Bare Land</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#42a5f5;"></div>Water Bodies</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#8d6e63;"></div>Mining Area</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+
+            <!-- ACCURACY METRICS -->
+            <div class="accuracy-box">
+                <h3>📊 Accuracy Metrics</h3>
+                <div class="accuracy-item">
+                    <div class="accuracy-label"><span>Overall Accuracy</span><span>87.3%</span></div>
+                    <div class="accuracy-bar"><div class="accuracy-fill" style="width:87.3%;"></div></div>
+                </div>
+
+                <div class="accuracy-item">
+                    <div class="accuracy-label"><span>Kappa Coefficient</span><span>0.84</span></div>
+                    <div class="accuracy-bar"><div class="accuracy-fill" style="width:84%; background:#81c784;"></div></div>
+                </div>
+
+                <div class="accuracy-item">
+                    <div class="accuracy-label"><span>Producer Accuracy</span><span>91.2%</span></div>
+                    <div class="accuracy-bar"><div class="accuracy-fill" style="width:91.2%; background:#42a5f5;"></div></div>
+                </div>
+
+                <div class="accuracy-item">
+                    <div class="accuracy-label"><span>User Accuracy</span><span>85.6%</span></div>
+                    <div class="accuracy-bar"><div class="accuracy-fill" style="width:85.6%; background:#ff8f00;"></div></div>
+                </div>
+            </div>
+
+            <!-- CHANGE DETECTION -->
+            <div class="change-box">
+                <h3>📅 Temporal Changes</h3>
+                <div class="change-item">
+                    <span class="change-label"><div class="legend-dot" style="background:#2e7d32; width:10px; height:10px; border-radius:2px;"></div>Dense Forest</span>
+                    <span class="change-val neg">▼ 18.4%</span>
+                </div>
+
+                <div class="change-item">
+                    <span class="change-label"><div class="legend-dot" style="background:#ff8f00; width:10px; height:10px; border-radius:2px;"></div>Built-up Area</span>
+                    <span class="change-val pos">▲ 12.7%</span>
+                </div>
+
+                <div class="change-item">
+                    <span class="change-label"><div class="legend-dot" style="background:#8d6e63; width:10px; height:10px; border-radius:2px;"></div>Mining Area</span>
+                    <span class="change-val pos">▲ 6.3%</span>
+                </div>
+
+                <div class="change-item">
+                    <span class="change-label"><div class="legend-dot" style="background:#81c784; width:10px; height:10px; border-radius:2px;"></div>Sparse Vegetation</span>
+                    <span class="change-val neg">▼ 4.1%</span>
+                </div>
+
+                <div class="change-item">
+                    <span class="change-label"><div class="legend-dot" style="background:#42a5f5; width:10px; height:10px; border-radius:2px;"></div>Water Bodies</span>
+                    <span class="change-val neg">▼ 2.1%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXPORT ROW -->
+    <div class="export-row">
+        <button class="export-btn">⬇ Export Map</button>
+        <button class="export-btn-outline">📄 Download Report</button>
+        <button class="export-btn-outline">📊 Confusion Matrix</button>
+    </div>
+</div>
+    </div>
+    </div>
+</div>
 </div>
 </body>
 </html>

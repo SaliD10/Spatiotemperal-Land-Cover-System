@@ -821,3 +821,53 @@ input[type="file"] {
     color: #555;
     font-family: Arial, sans-serif;
 }
+
+/* =====================
+   VIEW RESULTS SECTION
+===================== */
+.results-page {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.results-page h2 {
+    color:#1a3a1a;
+    font-size: 26px;
+    font-family: Arial,  sans-serif;
+    margin-bottom: 8px;
+}
+
+.time-filter {
+     display: flex;
+     gap:10px;
+     margin-bottom:24px;
+     flex-wrap: wrap;
+}
+
+
+.time-btn {
+    padding: 8px 18px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #fff;
+    cursor: pointer;
+    color: #555;
+    font-family: Arial, sans-serif;
+}
+
+.time-btn.active,
+.time-btn:hover {
+    background: #1a3a1a;
+    color: #ffd54f;
+    border-color: #1a3a1a;
+    font-weight: bold;
+}
+
+.result-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
